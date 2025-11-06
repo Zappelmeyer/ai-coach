@@ -1,0 +1,108 @@
+Athlete: Alex
+Goal: Bulk | Experience: Intermediate
+Calories Target: 3236 kcal
+Macros: 180P/410C/97F
+
+Training split: Push/Pull/Legs Hybrid
+
+Day 1: Push
+- Barbell Bench Press (Chest) — 4 x 6-8
+- Incline Dumbbell Press (Chest) — 3 x 8-10
+- Seated Dumbbell Shoulder Press (Shoulders) — 3 x 8-10
+- Cable Fly (Chest) — 3 x 12-15
+- Overhead Cable Extension (Triceps) — 3 x 10-12
+- Dips (Chest/Triceps) — 3 x AMRAP
+    note: Control the eccentric phase
+    note: Finish with deep stretch
+    note: Keep torso slightly forward
+
+Day 2: Pull
+- Weighted Pull-ups (Back) — 4 x 6-8
+- Barbell Row (Back) — 3 x 6-8
+- Lat Pulldown (Lats) — 3 x 10-12
+- Chest Supported Row (Upper Back) — 3 x 10-12
+- Face Pull (Rear Delts) — 3 x 15-20
+- Hammer Curl (Biceps) — 3 x 10-12
+    note: Use full range of motion
+
+Day 3: Legs
+- Back Squat (Quads/Glutes) — 4 x 5-8
+- Romanian Deadlift (Hamstrings) — 3 x 6-8
+- Leg Press (Quads) — 3 x 10-12
+- Walking Lunge (Glutes) — 3 x 12-14 steps per leg
+- Leg Curl (Hamstrings) — 3 x 12-15
+- Standing Calf Raise (Calves) — 4 x 12-15
+    note: Brace your core
+
+Day 4: Upper Accessory
+- Incline Bench Press (Chest) — 4 x 6-8
+- Pendlay Row (Back) — 4 x 6-8
+- Arnold Press (Shoulders) — 3 x 8-10
+- Cable Row (Back) — 3 x 10-12
+- Lat Raise (Shoulders) — 3 x 15-20
+- EZ Bar Curl (Biceps) — 3 x 10-12
+- Cable Triceps Pushdown (Triceps) — 3 x 10-12
+
+Day 5: Lower Accessory
+- Front Squat (Quads) — 4 x 5-7
+- Deadlift (Full Body) — 3 x 3-5
+- Bulgarian Split Squat (Quads/Glutes) — 3 x 8-10
+- Leg Curl (Hamstrings) — 3 x 12-15
+- Seated Calf Raise (Calves) — 4 x 12-15
+    note: Leave 1-2 reps in reserve
+
+Focus Points:
+- Prioritise progressive overload with 1-2% weekly load increases
+- Track your workouts to ensure consistent progression
+- Sleep 7-9 hours to aid recovery
+- Keep reps in reserve between 1-3 for compound lifts
+- Incorporate periodisation: undulate volume across weeks
+
+Daily Meal Plan:
+
+Anabolic Breakfast — 757 kcal | 71P 77C 21F
+  • 6 egg whites
+  • 1 whole egg
+  • 80g oats with berries
+  • 10g almond butter
+
+Lean Mass Lunch — 906 kcal | 77P 101C 24F
+  • 150g grilled chicken
+  • 150g jasmine rice
+  • 100g broccoli
+  • 10g olive oil
+
+Post-Workout Recovery — 624 kcal | 48P 67C 21F
+  • 170g greek yoghurt
+  • 40g honey
+  • 30g granola
+  • 20g walnuts
+
+Evening Feast — 950 kcal | 82P 83C 27F
+  • 180g lean beef
+  • 200g sweet potato
+  • 120g asparagus
+
+Totals: 3236 kcal, 278g protein, 328g carbs, 92g fats
+Hydration Goal: 3.3 L of water per day
+Supplementation:
+- Creatine Monohydrate 5g daily
+- Omega-3 fish oil to support health at higher calorie intake
+
+AI Training Insights:
+- Empfohlene wöchentliche Satzanzahl: 16 Sätze pro Hauptmuskelgruppe
+- Anvisierte durchschnittliche Trainingsintensität (RPE): 7.6
+- Deload-Empfehlung: alle 7 Wochen eine Entlastungswoche einplanen
+- Modellvertrauen: 89% basierend auf ähnlichen Athletenprofilen
+
+Weekly Focus:
+- Log every workout and rate perceived exertion
+- Perform mobility drills 10 minutes before lower body days
+- Increase calories by ~100 if weight has not changed after 2 weeks
+- Weekly check-in: bodyweight, measurements, progress photos
+
+Recovery Protocol:
+- Sleep hygiene: consistent bedtime, limit screens 1h before
+- Post-workout: stretch prime movers for 8-10 minutes
+- Include 1 active recovery session (light cycling or swimming) weekly
+- Schedule a deload every 6th week reducing volume by 30%
